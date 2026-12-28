@@ -38,7 +38,8 @@ jobs:
 
   push_to_registry:
     name: Push Docker image to Docker Hub
-    if: github.event_name == 'push'
+    # the server auto-updates from latest, so only master may publish it
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-latest
     steps:
