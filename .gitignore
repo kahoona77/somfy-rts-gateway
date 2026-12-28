@@ -1,1 +1,7 @@
 /somfy.yaml
+
+# HomeKit pairing data (contains the private key)
+/db/
+
+# local working notes
+/.scratch/
